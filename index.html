@@ -5,13 +5,322 @@
     <style>
       @import "./src/style.css";
     </style>
-    <title>JSDev</title>
+    <title>Receive Payment - Invoices</title>
   </head>
   <body>
-    <h1>Alright. You're set.</h1>
-      <h2 class="tintedBlackLeft">Now build something amazing!</h2>
-      <p>JS in FM is amazing</p>
-    <button type="button">Click Me!</button>
+    <div class="container">
+      <div class="header-section">
+        <button id="selectCustomerBtn" class="btn btn-primary" onclick="openCustomerLookup()">
+          Select Customer/Invoices
+        </button>
+      </div>
+
+      <!-- Payment Information Section -->
+      <div class="payment-info-section">
+        <h2>Payment Information</h2>
+        <div class="payment-info-grid">
+          <div class="form-group">
+            <label for="paymentDate">Payment Date *</label>
+            <input type="date" id="paymentDate" required />
+          </div>
+          <div class="form-group">
+            <label for="paymentAmount">Amount *</label>
+            <input type="number" id="paymentAmount" step="0.01" min="0" placeholder="0.00" required />
+          </div>
+          <div class="form-group">
+            <label for="paymentType">Payment Type *</label>
+            <select id="paymentType" required>
+              <option value="">-- Select Type --</option>
+              <option value="CC">Credit Card</option>
+              <option value="Check">Check</option>
+              <option value="Cash">Cash</option>
+              <option value="EFT">EFT</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="checkNumber">Check #</label>
+            <input type="text" id="checkNumber" placeholder="N/A if not a check" />
+          </div>
+          <div class="form-group">
+            <label for="checkDate">Check Date</label>
+            <input type="date" id="checkDate" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Invoices Section -->
+      <div class="invoices-section">
+        <h2>Invoices</h2>
+        <div class="invoices-container">
+          <div class="table-wrapper">
+            <table id="invoicesTable" class="invoices-table">
+              <thead>
+                <tr>
+                  <th>Invoice #</th>
+                  <th>Date</th>
+                  <th>Total</th>
+                  <th>Payments</th>
+                  <th>Balance</th>
+                  <th>Apply Amount</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="invoicesTableBody">
+                <!-- Will be populated by JavaScript -->
+              </tbody>
+              <tfoot>
+                <tr class="totals-row">
+                  <td colspan="2"><strong>TOTALS</strong></td>
+                  <td><strong id="totalInvoiceAmount">$0.00</strong></td>
+                  <td><strong id="totalPayments">$0.00</strong></td>
+                  <td><strong id="totalBalance">$0.00</strong></td>
+                  <td><strong id="totalApplied">$0.00</strong></td>
+                  <td></td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+
+          <!-- Summary Section -->
+          <div class="summary-section">
+            <div class="summary-item">
+              <span class="summary-label">Total Payment Amount:</span>
+              <span class="summary-value" id="summaryPaymentAmount">$0.00</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Total Applied to Invoices:</span>
+              <span class="summary-value" id="summaryAppliedAmount">$0.00</span>
+            </div>
+            <div class="summary-item highlight">
+              <span class="summary-label">Difference (Unapplied):</span>
+              <span class="summary-value" id="summaryDifference">$0.00</span>
+            </div>
+            <div class="summary-actions">
+              <button id="submitBtn" class="btn btn-primary" onclick="submitPayments()">Submit Payment</button>
+              <button id="chargeCCBtn" class="btn btn-primary" onclick="chargeCC()">Charge Credit Card</button>
+              <button id="resetBtn" class="btn btn-secondary" onclick="resetForm()">Reset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Customer Lookup Modal -->
+    <div id="customerModal" class="modal" style="display: none;">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Invoice Selection</h2>
+          <button class="modal-close" onclick="closeCustomerModal()">&times;</button>
+        </div>
+        
+        <!-- Tab Navigation -->
+        <div class="modal-tabs">
+          <button class="tab-button tab-active" onclick="switchTab('enterInvoices')">
+            Enter Invoices
+          </button>
+          <button class="tab-button" onclick="switchTab('selectCustomer')">
+            Select Customer
+          </button>
+          <button class="tab-button" onclick="switchTab('billingGroup')">
+            Billing Group
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <!-- Tab 1: Select Customer -->
+          <div id="selectCustomerTab" class="modal-tab">
+            <input 
+              type="text" 
+              id="customerFilter" 
+              class="customer-filter"
+              placeholder="Filter customers..."
+              onkeyup="filterCustomerList()"
+            />
+            <div class="customer-list-wrapper">
+              <table class="customer-list">
+                <tbody id="customerListBody">
+                  <!-- Will be populated by JavaScript -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 3: Billing Group -->
+          <div id="billingGroupTab" class="modal-tab">
+            <input
+              type="text"
+              id="billingGroupFilter"
+              class="customer-filter"
+              placeholder="Filter billing groups..."
+              onkeyup="filterBillingGroupList()"
+            />
+            <div class="customer-list-wrapper">
+              <table class="customer-list">
+                <tbody id="billingGroupListBody">
+                  <!-- Will be populated by JavaScript -->
+                </tbody>
+              </table>
+            </div>
+            <div class="invoice-input-footer">
+              <span id="billingGroupCount" class="billing-group-count">None selected</span>
+              <button class="btn btn-secondary" onclick="clearBillingGroupSelection()">Clear</button>
+              <button class="btn btn-primary" onclick="loadBillingGroupInvoices()">Load Invoices</button>
+            </div>
+          </div>
+
+          <!-- Tab 2: Enter Invoices -->
+          <div id="enterInvoicesTab" class="modal-tab modal-tab-active">
+            <div class="invoice-input-section">
+              <p class="invoice-instructions">Enter invoice numbers below (one per line or comma-separated)</p>
+              <textarea 
+                id="invoiceNumbersInput" 
+                class="invoice-textarea"
+                placeholder="Enter invoice numbers, e.g.&#10;INV-001&#10;INV-002&#10;INV-003"
+                rows="15"
+              ></textarea>
+              <div class="invoice-input-footer">
+                <button class="btn btn-secondary" onclick="clearInvoiceInput()">Clear</button>
+                <button class="btn btn-primary" onclick="submitInvoiceNumbers()">Load Invoices</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Error Modal -->
+    <div id="errorModal" class="modal" style="display: none;">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Error</h2>
+          <button class="modal-close" onclick="closeErrorModal()">&times;</button>
+        </div>
+        <div class="modal-body">
+          <p id="errorMessage"></p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" onclick="closeErrorModal()">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Processing Modal -->
+    <div id="processingModal" class="modal" style="display: none;">
+      <div class="modal-content modal-processing">
+        <div class="modal-body processing-body">
+          <div class="spinner"></div>
+          <p id="processingMessage">Processing payment...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Results Modal -->
+    <div id="resultsModal" class="modal" style="display: none;">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Payment Results</h2>
+          <button class="modal-close" onclick="closeResultsModal()">&times;</button>
+        </div>
+        <div class="modal-body results-body">
+          <p id="resultsMessage"></p>
+          <div id="successInvoices" style="display: none;">
+            <h3>Successful Invoices:</h3>
+            <ul id="successList"></ul>
+          </div>
+          <div id="failedInvoices" style="display: none;">
+            <h3>Failed Invoices:</h3>
+            <ul id="failedList"></ul>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" onclick="closeResultsModal()">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Credit Modal -->
+    <div id="creditModal" class="modal" style="display: none;">
+      <div class="modal-content modal-credit">
+        <div class="modal-header">
+          <h2 id="creditModalTitle">Apply Credit</h2>
+          <button class="modal-close" onclick="closeCreditModal()">&times;</button>
+        </div>
+        <div class="modal-body credit-modal-body">
+          <div class="credit-form-group">
+            <label for="creditAmount">Credit Amount *</label>
+            <input type="number" id="creditAmount" step="0.01" min="0" placeholder="0.00" />
+          </div>
+          <div class="credit-form-group credit-checkbox-group">
+            <label class="credit-checkbox-label">
+              <input type="checkbox" id="creditRecalculateTax" />
+              <span>Recalculate Tax</span>
+            </label>
+          </div>
+          <div class="credit-form-group">
+            <label for="creditReason">Credit Reason *</label>
+            <input type="text" id="creditReason" placeholder="Enter reason for credit..." />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" onclick="closeCreditModal()">Cancel</button>
+          <button class="btn btn-primary" onclick="applyCreditToInvoice()">Apply Credit</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Credit Success Modal -->
+    <div id="creditSuccessModal" class="modal" style="display: none;">
+      <div class="modal-content modal-credit-success">
+        <div class="modal-header">
+          <h2>Credit Applied</h2>
+        </div>
+        <div class="modal-body credit-success-body">
+          <div class="credit-success-icon">&#10003;</div>
+          <p id="creditSuccessMessage">Credit applied successfully.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" onclick="closeCreditSuccessModal()">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Credit Card Modal -->
+    <div id="creditCardModal" class="modal" style="display: none;">
+      <div class="modal-content modal-credit-card">
+        <div class="modal-header">
+          <h2>Charge Credit Card</h2>
+          <button class="modal-close" onclick="closeCreditCardModal()">&times;</button>
+        </div>
+        <div class="modal-body credit-card-body">
+          <div class="credit-card-form-group">
+            <label for="cardPaymentAmount">Payment Amount</label>
+            <input type="text" id="cardPaymentAmount" readonly class="readonly-input" />
+          </div>
+          <div class="credit-card-form-group">
+            <label for="cardholderName">Name *</label>
+            <input type="text" id="cardholderName" placeholder="Cardholder Name" />
+          </div>
+          <div class="credit-card-form-group">
+            <label for="cardNumber">Card Number *</label>
+            <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19" />
+          </div>
+          <div class="credit-card-row">
+            <div class="credit-card-form-group">
+              <label for="cardExpire">Expiration (MMYY) *</label>
+              <input type="text" id="cardExpire" placeholder="MMYY" maxlength="4" />
+            </div>
+            <div class="credit-card-form-group">
+              <label for="cardCVV">CVV *</label>
+              <input type="text" id="cardCVV" placeholder="123" maxlength="4" />
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" onclick="closeCreditCardModal()">Cancel</button>
+          <button class="btn btn-primary" onclick="processCreditCardPayment()">Charge Card</button>
+        </div>
+      </div>
+    </div>
 
     <script type="module">
       import "./src/index.js";

@@ -1,0 +1,1082 @@
+[
+	{
+		"Date" : "10/23/2015",
+		"InvoiceTotal" : "88",
+		"Payments" : "88",
+		"__kp_Invoice" : "49451"
+	},
+	{
+		"Date" : "2/16/2016",
+		"InvoiceTotal" : "79",
+		"Payments" : "79",
+		"__kp_Invoice" : "53112"
+	},
+	{
+		"Date" : "3/30/2016",
+		"InvoiceTotal" : "227",
+		"Payments" : "227",
+		"__kp_Invoice" : "52780"
+	},
+	{
+		"Date" : "9/14/2016",
+		"InvoiceTotal" : "231.12",
+		"Payments" : "",
+		"__kp_Invoice" : "59768"
+	},
+	{
+		"Date" : "10/3/2016",
+		"InvoiceTotal" : "146.28",
+		"Payments" : "146.28",
+		"__kp_Invoice" : "60399"
+	},
+	{
+		"Date" : "12/30/2016",
+		"InvoiceTotal" : "79",
+		"Payments" : "79",
+		"__kp_Invoice" : "62580"
+	},
+	{
+		"Date" : "1/4/2017",
+		"InvoiceTotal" : "138",
+		"Payments" : "138",
+		"__kp_Invoice" : "63646"
+	},
+	{
+		"Date" : "3/31/2017",
+		"InvoiceTotal" : "138",
+		"Payments" : "138",
+		"__kp_Invoice" : "66945"
+	},
+	{
+		"Date" : "9/29/2017",
+		"InvoiceTotal" : "384.95",
+		"Payments" : "",
+		"__kp_Invoice" : "73766"
+	},
+	{
+		"Date" : "12/18/2017",
+		"InvoiceTotal" : "413.4",
+		"Payments" : "",
+		"__kp_Invoice" : "76504"
+	},
+	{
+		"Date" : "5/2/2018",
+		"InvoiceTotal" : "193.96",
+		"Payments" : "193.96",
+		"__kp_Invoice" : "80435"
+	},
+	{
+		"Date" : "4/2/2018",
+		"InvoiceTotal" : "291.7",
+		"Payments" : "291.7",
+		"__kp_Invoice" : "80434"
+	},
+	{
+		"Date" : "4/10/2018",
+		"InvoiceTotal" : "156.5",
+		"Payments" : "156.5",
+		"__kp_Invoice" : "80700"
+	},
+	{
+		"Date" : "4/12/2018",
+		"InvoiceTotal" : "249.85",
+		"Payments" : "249.85",
+		"__kp_Invoice" : "80442"
+	},
+	{
+		"Date" : "6/27/2018",
+		"InvoiceTotal" : "904.67",
+		"Payments" : "",
+		"__kp_Invoice" : "83300"
+	},
+	{
+		"Date" : "9/14/2018",
+		"InvoiceTotal" : "224.55",
+		"Payments" : "",
+		"__kp_Invoice" : "86052"
+	},
+	{
+		"Date" : "4/12/2019",
+		"InvoiceTotal" : "418.12",
+		"Payments" : "",
+		"__kp_Invoice" : "92161"
+	},
+	{
+		"Date" : "8/27/2019",
+		"InvoiceTotal" : "560.87",
+		"Payments" : "",
+		"__kp_Invoice" : "98652"
+	},
+	{
+		"Date" : "10/24/2019",
+		"InvoiceTotal" : "74.35",
+		"Payments" : "",
+		"__kp_Invoice" : "100315"
+	},
+	{
+		"Date" : "12/9/2019",
+		"InvoiceTotal" : "148.3",
+		"Payments" : "",
+		"__kp_Invoice" : "102292"
+	},
+	{
+		"Date" : "12/18/2019",
+		"InvoiceTotal" : "148.3",
+		"Payments" : "",
+		"__kp_Invoice" : "102785"
+	},
+	{
+		"Date" : "2/3/2020",
+		"InvoiceTotal" : "149.7",
+		"Payments" : "",
+		"__kp_Invoice" : "104836"
+	},
+	{
+		"Date" : "2/11/2020",
+		"InvoiceTotal" : "360.34",
+		"Payments" : "",
+		"__kp_Invoice" : "105269"
+	},
+	{
+		"Date" : "5/28/2020",
+		"InvoiceTotal" : "160.4",
+		"Payments" : "",
+		"__kp_Invoice" : "107263"
+	},
+	{
+		"Date" : "11/8/2021",
+		"InvoiceTotal" : "254.24",
+		"Payments" : "",
+		"__kp_Invoice" : "126148"
+	},
+	{
+		"Date" : "2/7/2022",
+		"InvoiceTotal" : "386.69",
+		"Payments" : "",
+		"__kp_Invoice" : "128945"
+	},
+	{
+		"Date" : "6/13/2022",
+		"InvoiceTotal" : "702.7",
+		"Payments" : "",
+		"__kp_Invoice" : "134527"
+	},
+	{
+		"Date" : "6/21/2022",
+		"InvoiceTotal" : "828.44",
+		"Payments" : "300",
+		"__kp_Invoice" : "134696"
+	},
+	{
+		"Date" : "7/6/2022",
+		"InvoiceTotal" : "557.19",
+		"Payments" : "",
+		"__kp_Invoice" : "135072"
+	},
+	{
+		"Date" : "8/24/2022",
+		"InvoiceTotal" : "225.66",
+		"Payments" : "",
+		"__kp_Invoice" : "137398"
+	},
+	{
+		"Date" : "8/29/2022",
+		"InvoiceTotal" : "193.56",
+		"Payments" : "",
+		"__kp_Invoice" : "137399"
+	},
+	{
+		"Date" : "11/14/2022",
+		"InvoiceTotal" : "83.41",
+		"Payments" : "",
+		"__kp_Invoice" : "140468"
+	},
+	{
+		"Date" : "1/19/2023",
+		"InvoiceTotal" : "875.63",
+		"Payments" : "",
+		"__kp_Invoice" : "143112"
+	},
+	{
+		"Date" : "4/11/2023",
+		"InvoiceTotal" : "500.44",
+		"Payments" : "",
+		"__kp_Invoice" : "145551"
+	},
+	{
+		"Date" : "8/21/2023",
+		"InvoiceTotal" : "112.3",
+		"Payments" : "",
+		"__kp_Invoice" : "151410"
+	},
+	{
+		"Date" : "8/25/2023",
+		"InvoiceTotal" : "920.84",
+		"Payments" : "",
+		"__kp_Invoice" : "151713"
+	},
+	{
+		"Date" : "9/13/2023",
+		"InvoiceTotal" : "637.4",
+		"Payments" : "",
+		"__kp_Invoice" : "152402"
+	},
+	{
+		"Date" : "10/10/2023",
+		"InvoiceTotal" : "379.74",
+		"Payments" : "",
+		"__kp_Invoice" : "153916"
+	},
+	{
+		"Date" : "3/5/2024",
+		"InvoiceTotal" : "195.99",
+		"Payments" : "",
+		"__kp_Invoice" : "160048"
+	},
+	{
+		"Date" : "3/13/2024",
+		"InvoiceTotal" : "518.74",
+		"Payments" : "",
+		"__kp_Invoice" : "159659"
+	},
+	{
+		"Date" : "3/25/2024",
+		"InvoiceTotal" : "197.84",
+		"Payments" : "",
+		"__kp_Invoice" : "160749"
+	},
+	{
+		"Date" : "3/29/2024",
+		"InvoiceTotal" : "280.74",
+		"Payments" : "",
+		"__kp_Invoice" : "160677"
+	},
+	{
+		"Date" : "7/1/2024",
+		"InvoiceTotal" : "269.48",
+		"Payments" : "251.85",
+		"__kp_Invoice" : "165282"
+	},
+	{
+		"Date" : "4/10/2025",
+		"InvoiceTotal" : "296.28",
+		"Payments" : "",
+		"__kp_Invoice" : "177172"
+	},
+	{
+		"Date" : "8/26/2025",
+		"InvoiceTotal" : "877.2",
+		"Payments" : "",
+		"__kp_Invoice" : "186332"
+	},
+	{
+		"Date" : "9/7/2025",
+		"InvoiceTotal" : "454.48",
+		"Payments" : "",
+		"__kp_Invoice" : "186903"
+	},
+	{
+		"Date" : "11/24/2025",
+		"InvoiceTotal" : "751.12",
+		"Payments" : "",
+		"__kp_Invoice" : "191391"
+	},
+	{
+		"Date" : "12/5/2025",
+		"InvoiceTotal" : "369.78",
+		"Payments" : "",
+		"__kp_Invoice" : "191846"
+	},
+	{
+		"Date" : "12/9/2025",
+		"InvoiceTotal" : "272.74",
+		"Payments" : "",
+		"__kp_Invoice" : "192091"
+	},
+	{
+		"Date" : "1/5/2026",
+		"InvoiceTotal" : "344.43",
+		"Payments" : "",
+		"__kp_Invoice" : "193098"
+	},
+	{
+		"Date" : "1/14/2026",
+		"InvoiceTotal" : "111.25",
+		"Payments" : "",
+		"__kp_Invoice" : "193128"
+	},
+	{
+		"Date" : "2/3/2026",
+		"InvoiceTotal" : "0",
+		"Payments" : "",
+		"__kp_Invoice" : "194938"
+	},
+	{
+		"Date" : "2/3/2026",
+		"InvoiceTotal" : "881.44",
+		"Payments" : "",
+		"__kp_Invoice" : "194712"
+	},
+	{
+		"Date" : "2/6/2026",
+		"InvoiceTotal" : "407.99",
+		"Payments" : "",
+		"__kp_Invoice" : "194407"
+	},
+	{
+		"Date" : "2/16/2026",
+		"InvoiceTotal" : "0",
+		"Payments" : "",
+		"__kp_Invoice" : "195694"
+	},
+	{
+		"Date" : "2/18/2026",
+		"InvoiceTotal" : "174.95",
+		"Payments" : "",
+		"__kp_Invoice" : "195674"
+	},
+	{
+		"Date" : "2/18/2026",
+		"InvoiceTotal" : "214.9",
+		"Payments" : "",
+		"__kp_Invoice" : "195675"
+	},
+	{
+		"Date" : "2/18/2026",
+		"InvoiceTotal" : "214.9",
+		"Payments" : "",
+		"__kp_Invoice" : "195676"
+	},
+	{
+		"Date" : "2/20/2026",
+		"InvoiceTotal" : "489.85",
+		"Payments" : "",
+		"__kp_Invoice" : "195481"
+	},
+	{
+		"Date" : "2/23/2026",
+		"InvoiceTotal" : "112.3",
+		"Payments" : "",
+		"__kp_Invoice" : "195954"
+	},
+	{
+		"Date" : "2/24/2026",
+		"InvoiceTotal" : "187.2",
+		"Payments" : "",
+		"__kp_Invoice" : "196104"
+	},
+	{
+		"Date" : "3/2/2026",
+		"InvoiceTotal" : "343.57",
+		"Payments" : "",
+		"__kp_Invoice" : "196250"
+	},
+	{
+		"Date" : "3/5/2026",
+		"InvoiceTotal" : "213.89",
+		"Payments" : "",
+		"__kp_Invoice" : "195163"
+	},
+	{
+		"Date" : "3/16/2026",
+		"InvoiceTotal" : "439.69",
+		"Payments" : "",
+		"__kp_Invoice" : "196917"
+	},
+	{
+		"Date" : "3/17/2026",
+		"InvoiceTotal" : "229.94",
+		"Payments" : "",
+		"__kp_Invoice" : "196981"
+	},
+	{
+		"Date" : "3/23/2026",
+		"InvoiceTotal" : "299.44",
+		"Payments" : "",
+		"__kp_Invoice" : "197762"
+	},
+	{
+		"Date" : "3/25/2026",
+		"InvoiceTotal" : "969.6",
+		"Payments" : "",
+		"__kp_Invoice" : "197465"
+	},
+	{
+		"Date" : "3/30/2026",
+		"InvoiceTotal" : "112.82",
+		"Payments" : "",
+		"__kp_Invoice" : "197865"
+	},
+	{
+		"Date" : "3/31/2026",
+		"InvoiceTotal" : "606.32",
+		"Payments" : "563.65",
+		"__kp_Invoice" : "198094"
+	},
+	{
+		"Date" : "3/31/2026",
+		"InvoiceTotal" : "227.79",
+		"Payments" : "",
+		"__kp_Invoice" : "197702"
+	},
+	{
+		"Date" : "3/31/2026",
+		"InvoiceTotal" : "916.46",
+		"Payments" : "",
+		"__kp_Invoice" : "198147"
+	},
+	{
+		"Date" : "4/8/2026",
+		"InvoiceTotal" : "486.58",
+		"Payments" : "",
+		"__kp_Invoice" : "198045"
+	},
+	{
+		"Date" : "4/13/2026",
+		"InvoiceTotal" : "421.56",
+		"Payments" : "",
+		"__kp_Invoice" : "198458"
+	},
+	{
+		"Date" : "4/14/2026",
+		"InvoiceTotal" : "128.35",
+		"Payments" : "",
+		"__kp_Invoice" : "198043"
+	},
+	{
+		"Date" : "4/14/2026",
+		"InvoiceTotal" : "411.74",
+		"Payments" : "",
+		"__kp_Invoice" : "199130"
+	},
+	{
+		"Date" : "4/15/2026",
+		"InvoiceTotal" : "197.84",
+		"Payments" : "",
+		"__kp_Invoice" : "199080"
+	},
+	{
+		"Date" : "4/15/2026",
+		"InvoiceTotal" : "582.78",
+		"Payments" : "",
+		"__kp_Invoice" : "199090"
+	},
+	{
+		"Date" : "5/15/2026",
+		"InvoiceTotal" : "609.53",
+		"Payments" : "",
+		"__kp_Invoice" : "199091"
+	},
+	{
+		"Date" : "4/16/2026",
+		"InvoiceTotal" : "195.99",
+		"Payments" : "",
+		"__kp_Invoice" : "198985"
+	},
+	{
+		"Date" : "4/20/2026",
+		"InvoiceTotal" : "185.45",
+		"Payments" : "",
+		"__kp_Invoice" : "199190"
+	},
+	{
+		"Date" : "4/23/2026",
+		"InvoiceTotal" : "112.3",
+		"Payments" : "",
+		"__kp_Invoice" : "199637"
+	},
+	{
+		"Date" : "4/23/2026",
+		"InvoiceTotal" : "187.2",
+		"Payments" : "",
+		"__kp_Invoice" : "198828"
+	},
+	{
+		"Date" : "4/28/2026",
+		"InvoiceTotal" : "123",
+		"Payments" : "",
+		"__kp_Invoice" : "199937"
+	},
+	{
+		"Date" : "4/28/2026",
+		"InvoiceTotal" : "518.84",
+		"Payments" : "",
+		"__kp_Invoice" : "199395"
+	},
+	{
+		"Date" : "4/29/2026",
+		"InvoiceTotal" : "488.86",
+		"Payments" : "",
+		"__kp_Invoice" : "199284"
+	},
+	{
+		"Date" : "4/30/2026",
+		"InvoiceTotal" : "187.2",
+		"Payments" : "",
+		"__kp_Invoice" : "200054"
+	},
+	{
+		"Date" : "4/30/2026",
+		"InvoiceTotal" : "454.54",
+		"Payments" : "",
+		"__kp_Invoice" : "199193"
+	},
+	{
+		"Date" : "5/4/2026",
+		"InvoiceTotal" : "280.74",
+		"Payments" : "",
+		"__kp_Invoice" : "198069"
+	},
+	{
+		"Date" : "5/4/2026",
+		"InvoiceTotal" : "121.85",
+		"Payments" : "",
+		"__kp_Invoice" : "199780"
+	},
+	{
+		"Date" : "5/4/2026",
+		"InvoiceTotal" : "344.34",
+		"Payments" : "",
+		"__kp_Invoice" : "199787"
+	},
+	{
+		"Date" : "5/4/2026",
+		"InvoiceTotal" : "379.64",
+		"Payments" : "",
+		"__kp_Invoice" : "199808"
+	},
+	{
+		"Date" : "5/4/2026",
+		"InvoiceTotal" : "197.9",
+		"Payments" : "",
+		"__kp_Invoice" : "200169"
+	},
+	{
+		"Date" : "5/5/2026",
+		"InvoiceTotal" : "197.9",
+		"Payments" : "",
+		"__kp_Invoice" : "200204"
+	},
+	{
+		"Date" : "5/5/2026",
+		"InvoiceTotal" : "197.84",
+		"Payments" : "",
+		"__kp_Invoice" : "200014"
+	},
+	{
+		"Date" : "5/5/2026",
+		"InvoiceTotal" : "123",
+		"Payments" : "",
+		"__kp_Invoice" : "200053"
+	},
+	{
+		"Date" : "5/5/2026",
+		"InvoiceTotal" : "839.58",
+		"Payments" : "",
+		"__kp_Invoice" : "199891"
+	},
+	{
+		"Date" : "5/5/2026",
+		"InvoiceTotal" : "229.94",
+		"Payments" : "",
+		"__kp_Invoice" : "199909"
+	},
+	{
+		"Date" : "5/6/2026",
+		"InvoiceTotal" : "775.38",
+		"Payments" : "",
+		"__kp_Invoice" : "200025"
+	},
+	{
+		"Date" : "5/7/2026",
+		"InvoiceTotal" : "1360.04",
+		"Payments" : "",
+		"__kp_Invoice" : "200297"
+	},
+	{
+		"Date" : "5/7/2026",
+		"InvoiceTotal" : "1443.8",
+		"Payments" : "",
+		"__kp_Invoice" : "200604"
+	},
+	{
+		"Date" : "5/10/2026",
+		"InvoiceTotal" : "549.7",
+		"Payments" : "",
+		"__kp_Invoice" : "200469"
+	},
+	{
+		"Date" : "5/10/2026",
+		"InvoiceTotal" : "0",
+		"Payments" : "",
+		"__kp_Invoice" : "200613"
+	},
+	{
+		"Date" : "5/10/2026",
+		"InvoiceTotal" : "283.44",
+		"Payments" : "",
+		"__kp_Invoice" : "200645"
+	},
+	{
+		"Date" : "5/10/2026",
+		"InvoiceTotal" : "385.09",
+		"Payments" : "",
+		"__kp_Invoice" : "200623"
+	},
+	{
+		"Date" : "5/11/2026",
+		"InvoiceTotal" : "709.73",
+		"Payments" : "",
+		"__kp_Invoice" : "200325"
+	},
+	{
+		"Date" : "5/11/2026",
+		"InvoiceTotal" : "144.06",
+		"Payments" : "",
+		"__kp_Invoice" : "200247"
+	},
+	{
+		"Date" : "5/11/2026",
+		"InvoiceTotal" : "302.99",
+		"Payments" : "",
+		"__kp_Invoice" : "200863"
+	},
+	{
+		"Date" : "6/1/2026",
+		"InvoiceTotal" : "362.06",
+		"Payments" : "",
+		"__kp_Invoice" : "200768"
+	},
+	{
+		"Date" : "5/11/2026",
+		"InvoiceTotal" : "229.46",
+		"Payments" : "",
+		"__kp_Invoice" : "200467"
+	},
+	{
+		"Date" : "5/11/2026",
+		"InvoiceTotal" : "315.78",
+		"Payments" : "",
+		"__kp_Invoice" : "200691"
+	},
+	{
+		"Date" : "5/11/2026",
+		"InvoiceTotal" : "212",
+		"Payments" : "",
+		"__kp_Invoice" : "200122"
+	},
+	{
+		"Date" : "6/10/2026",
+		"InvoiceTotal" : "417.14",
+		"Payments" : "",
+		"__kp_Invoice" : "200689"
+	},
+	{
+		"Date" : "5/12/2026",
+		"InvoiceTotal" : "121.85",
+		"Payments" : "",
+		"__kp_Invoice" : "200038"
+	},
+	{
+		"Date" : "5/12/2026",
+		"InvoiceTotal" : "123.57",
+		"Payments" : "",
+		"__kp_Invoice" : "200265"
+	},
+	{
+		"Date" : "5/12/2026",
+		"InvoiceTotal" : "444.83",
+		"Payments" : "",
+		"__kp_Invoice" : "200021"
+	},
+	{
+		"Date" : "5/12/2026",
+		"InvoiceTotal" : "196.05",
+		"Payments" : "",
+		"__kp_Invoice" : "200625"
+	},
+	{
+		"Date" : "5/12/2026",
+		"InvoiceTotal" : "291.34",
+		"Payments" : "",
+		"__kp_Invoice" : "200294"
+	},
+	{
+		"Date" : "5/12/2026",
+		"InvoiceTotal" : "507.93",
+		"Payments" : "",
+		"__kp_Invoice" : "200782"
+	},
+	{
+		"Date" : "5/12/2026",
+		"InvoiceTotal" : "545.58",
+		"Payments" : "",
+		"__kp_Invoice" : "200808"
+	},
+	{
+		"Date" : "5/13/2026",
+		"InvoiceTotal" : "344.45",
+		"Payments" : "",
+		"__kp_Invoice" : "199753"
+	},
+	{
+		"Date" : "5/13/2026",
+		"InvoiceTotal" : "227.79",
+		"Payments" : "",
+		"__kp_Invoice" : "200045"
+	},
+	{
+		"Date" : "5/13/2026",
+		"InvoiceTotal" : "111.25",
+		"Payments" : "",
+		"__kp_Invoice" : "200083"
+	},
+	{
+		"Date" : "5/13/2026",
+		"InvoiceTotal" : "831.68",
+		"Payments" : "",
+		"__kp_Invoice" : "200123"
+	},
+	{
+		"Date" : "5/13/2026",
+		"InvoiceTotal" : "121.85",
+		"Payments" : "",
+		"__kp_Invoice" : "200262"
+	},
+	{
+		"Date" : "5/13/2026",
+		"InvoiceTotal" : "354.99",
+		"Payments" : "",
+		"__kp_Invoice" : "200783"
+	},
+	{
+		"Date" : "5/14/2026",
+		"InvoiceTotal" : "1203.48",
+		"Payments" : "",
+		"__kp_Invoice" : "197841"
+	},
+	{
+		"Date" : "5/15/2026",
+		"InvoiceTotal" : "481.18",
+		"Payments" : "",
+		"__kp_Invoice" : "199773"
+	},
+	{
+		"Date" : "5/15/2026",
+		"InvoiceTotal" : "121.85",
+		"Payments" : "",
+		"__kp_Invoice" : "200324"
+	},
+	{
+		"Date" : "5/15/2026",
+		"InvoiceTotal" : "121.85",
+		"Payments" : "",
+		"__kp_Invoice" : "200911"
+	},
+	{
+		"Date" : "5/15/2026",
+		"InvoiceTotal" : "312.59",
+		"Payments" : "",
+		"__kp_Invoice" : "201046"
+	},
+	{
+		"Date" : "5/15/2026",
+		"InvoiceTotal" : "121.85",
+		"Payments" : "",
+		"__kp_Invoice" : "200639"
+	},
+	{
+		"Date" : "5/15/2026",
+		"InvoiceTotal" : "187.2",
+		"Payments" : "",
+		"__kp_Invoice" : "200840"
+	},
+	{
+		"Date" : "5/15/2026",
+		"InvoiceTotal" : "240.7",
+		"Payments" : "",
+		"__kp_Invoice" : "200553"
+	},
+	{
+		"Date" : "5/18/2026",
+		"InvoiceTotal" : "534.9",
+		"Payments" : "",
+		"__kp_Invoice" : "200769"
+	},
+	{
+		"Date" : "5/18/2026",
+		"InvoiceTotal" : "864.6",
+		"Payments" : "",
+		"__kp_Invoice" : "200770"
+	},
+	{
+		"Date" : "5/18/2026",
+		"InvoiceTotal" : "112.3",
+		"Payments" : "",
+		"__kp_Invoice" : "201048"
+	},
+	{
+		"Date" : "5/18/2026",
+		"InvoiceTotal" : "208.54",
+		"Payments" : "",
+		"__kp_Invoice" : "200570"
+	},
+	{
+		"Date" : "5/22/2026",
+		"InvoiceTotal" : "360.35",
+		"Payments" : "",
+		"__kp_Invoice" : "201610"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "346.78",
+		"Payments" : "",
+		"__kp_Invoice" : "200999"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "197.43",
+		"Payments" : "",
+		"__kp_Invoice" : "201119"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "284.77",
+		"Payments" : "",
+		"__kp_Invoice" : "201031"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "234.15",
+		"Payments" : "",
+		"__kp_Invoice" : "201125"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "810.42",
+		"Payments" : "",
+		"__kp_Invoice" : "201143"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "433.08",
+		"Payments" : "",
+		"__kp_Invoice" : "201380"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "123",
+		"Payments" : "",
+		"__kp_Invoice" : "201393"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "400.88",
+		"Payments" : "",
+		"__kp_Invoice" : "201414"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "208.54",
+		"Payments" : "",
+		"__kp_Invoice" : "201437"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "372.2",
+		"Payments" : "",
+		"__kp_Invoice" : "201453"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "121.85",
+		"Payments" : "",
+		"__kp_Invoice" : "201472"
+	},
+	{
+		"Date" : "5/26/2026",
+		"InvoiceTotal" : "304.84",
+		"Payments" : "",
+		"__kp_Invoice" : "201504"
+	},
+	{
+		"Date" : "6/1/2026",
+		"InvoiceTotal" : "450.34",
+		"Payments" : "",
+		"__kp_Invoice" : "201549"
+	},
+	{
+		"Date" : "5/27/2026",
+		"InvoiceTotal" : "439.69",
+		"Payments" : "",
+		"__kp_Invoice" : "200963"
+	},
+	{
+		"Date" : "5/27/2026",
+		"InvoiceTotal" : "429.03",
+		"Payments" : "",
+		"__kp_Invoice" : "201032"
+	},
+	{
+		"Date" : "5/27/2026",
+		"InvoiceTotal" : "227.79",
+		"Payments" : "",
+		"__kp_Invoice" : "200986"
+	},
+	{
+		"Date" : "5/27/2026",
+		"InvoiceTotal" : "609.18",
+		"Payments" : "",
+		"__kp_Invoice" : "201024"
+	},
+	{
+		"Date" : "5/27/2026",
+		"InvoiceTotal" : "217.19",
+		"Payments" : "",
+		"__kp_Invoice" : "201025"
+	},
+	{
+		"Date" : "5/28/2026",
+		"InvoiceTotal" : "144.4",
+		"Payments" : "",
+		"__kp_Invoice" : "201239"
+	},
+	{
+		"Date" : "5/29/2026",
+		"InvoiceTotal" : "144.4",
+		"Payments" : "",
+		"__kp_Invoice" : "201436"
+	},
+	{
+		"Date" : "5/29/2026",
+		"InvoiceTotal" : "123",
+		"Payments" : "",
+		"__kp_Invoice" : "201324"
+	},
+	{
+		"Date" : "5/29/2026",
+		"InvoiceTotal" : "208.54",
+		"Payments" : "",
+		"__kp_Invoice" : "201334"
+	},
+	{
+		"Date" : "5/29/2026",
+		"InvoiceTotal" : "625.63",
+		"Payments" : "",
+		"__kp_Invoice" : "201433"
+	},
+	{
+		"Date" : "5/29/2026",
+		"InvoiceTotal" : "639.54",
+		"Payments" : "",
+		"__kp_Invoice" : "201372"
+	},
+	{
+		"Date" : "5/29/2026",
+		"InvoiceTotal" : "123",
+		"Payments" : "",
+		"__kp_Invoice" : "201348"
+	},
+	{
+		"Date" : "5/29/2026",
+		"InvoiceTotal" : "123",
+		"Payments" : "",
+		"__kp_Invoice" : "201460"
+	},
+	{
+		"Date" : "5/31/2026",
+		"InvoiceTotal" : "325.15",
+		"Payments" : "",
+		"__kp_Invoice" : "201045"
+	},
+	{
+		"Date" : "5/31/2026",
+		"InvoiceTotal" : "395.17",
+		"Payments" : "",
+		"__kp_Invoice" : "201050"
+	},
+	{
+		"Date" : "5/31/2026",
+		"InvoiceTotal" : "135.63",
+		"Payments" : "",
+		"__kp_Invoice" : "201102"
+	},
+	{
+		"Date" : "5/31/2026",
+		"InvoiceTotal" : "619.78",
+		"Payments" : "",
+		"__kp_Invoice" : "201260"
+	},
+	{
+		"Date" : "5/31/2026",
+		"InvoiceTotal" : "465.98",
+		"Payments" : "",
+		"__kp_Invoice" : "201400"
+	},
+	{
+		"Date" : "5/31/2026",
+		"InvoiceTotal" : "238.45",
+		"Payments" : "",
+		"__kp_Invoice" : "201510"
+	},
+	{
+		"Date" : "6/1/2026",
+		"InvoiceTotal" : "657.94",
+		"Payments" : "",
+		"__kp_Invoice" : "201064"
+	},
+	{
+		"Date" : "6/1/2026",
+		"InvoiceTotal" : "524.09",
+		"Payments" : "",
+		"__kp_Invoice" : "201531"
+	},
+	{
+		"Date" : "6/2/2026",
+		"InvoiceTotal" : "395.79",
+		"Payments" : "",
+		"__kp_Invoice" : "200819"
+	},
+	{
+		"Date" : "6/2/2026",
+		"InvoiceTotal" : "222.45",
+		"Payments" : "",
+		"__kp_Invoice" : "201451"
+	},
+	{
+		"Date" : "6/2/2026",
+		"InvoiceTotal" : "283.44",
+		"Payments" : "",
+		"__kp_Invoice" : "201527"
+	},
+	{
+		"Date" : "6/2/2026",
+		"InvoiceTotal" : "155.1",
+		"Payments" : "",
+		"__kp_Invoice" : "201552"
+	},
+	{
+		"Date" : "6/2/2026",
+		"InvoiceTotal" : "347.7",
+		"Payments" : "",
+		"__kp_Invoice" : "201505"
+	},
+	{
+		"Date" : "6/2/2026",
+		"InvoiceTotal" : "732.58",
+		"Payments" : "",
+		"__kp_Invoice" : "201627"
+	},
+	{
+		"Date" : "6/2/2026",
+		"InvoiceTotal" : "123",
+		"Payments" : "",
+		"__kp_Invoice" : "201717"
+	},
+	{
+		"Date" : "6/2/2026",
+		"InvoiceTotal" : "636.28",
+		"Payments" : "",
+		"__kp_Invoice" : "201767"
+	}
+]
